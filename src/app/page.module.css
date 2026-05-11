@@ -1,0 +1,52 @@
+.main {
+  min-height: 100vh;
+}
+
+.hero {
+  background: linear-gradient(120deg, var(--color-primary), var(--color-primary-container));
+  color: var(--color-on-primary);
+  padding: var(--spacing-16) var(--spacing-8);
+  min-height: 70vh;
+  display: flex;
+  align-items: center;
+  border-bottom-left-radius: 40px;
+  border-bottom-right-radius: 40px;
+}
+
+.heroContent {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.heroContent h1 {
+  color: var(--color-on-primary);
+  margin-bottom: var(--spacing-6);
+}
+
+.heroContent p {
+  margin-bottom: var(--spacing-8);
+  opacity: 0.9;
+  max-width: 600px;
+}
+
+.ctaGroup {
+  display: flex;
+  gap: var(--spacing-4);
+}
+
+.coursesSection {
+  padding: var(--spacing-16) var(--spacing-8);
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.coursesSection h2 {
+  margin-bottom: var(--spacing-10);
+  text-align: center;
+}
+
+.courseGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: var(--spacing-8);
+}

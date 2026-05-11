@@ -1,0 +1,128 @@
+:root {
+  --color-surface: #fef9f3;
+  --color-surface-container-low: #f8f3ed;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-high: #ece7e2;
+  --color-surface-container-highest: #e6e2dc;
+  
+  --color-primary: #825500;
+  --color-primary-container: #f4a300;
+  --color-primary-fixed: #ffddb3;
+  --color-primary-fixed-dim: #ffb951;
+  --color-on-primary: #ffffff;
+  --color-on-primary-container: #613e00;
+
+  --color-secondary: #2c694e;
+  --color-on-surface: #1d1b18;
+  --color-on-surface-variant: #524533;
+  
+  --color-outline: #857461;
+  --color-outline-variant: rgba(215, 195, 173, 0.15); /* Ghost Border fallback */
+  
+  --color-error: #ba1a1a;
+  
+  /* Spacing */
+  --spacing-1: 0.25rem;
+  --spacing-2: 0.5rem;
+  --spacing-3: 0.75rem;
+  --spacing-4: 1rem;
+  --spacing-6: 1.5rem;
+  --spacing-8: 2rem;
+  --spacing-10: 2.5rem;
+  --spacing-16: 4rem;
+  
+  /* Roundedness */
+  --rounded-sm: 0.25rem;
+  --rounded-md: 0.75rem;
+  --rounded-lg: 1rem;
+  --rounded-full: 9999px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--color-surface);
+  color: var(--color-on-surface);
+  font-family: var(--font-inter), sans-serif;
+  line-height: 1.5;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-playfair), serif;
+  color: var(--color-on-surface);
+  margin-top: 0;
+  font-weight: 500;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* Base Utility Classes mapping to design system */
+.bg-surface { background-color: var(--color-surface); }
+.bg-surface-low { background-color: var(--color-surface-container-low); }
+.bg-surface-lowest { background-color: var(--color-surface-container-lowest); }
+.bg-surface-high { background-color: var(--color-surface-container-high); }
+
+.text-primary { color: var(--color-primary); }
+.text-secondary { color: var(--color-secondary); }
+.text-on-surface { color: var(--color-on-surface); }
+.text-on-surface-variant { color: var(--color-on-surface-variant); }
+
+/* Typography */
+.display-lg {
+  font-size: 3.5rem;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+}
+
+.headline-lg {
+  font-size: 2rem;
+  line-height: 1.2;
+}
+
+.title-sm {
+  font-size: 1rem;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+}
+
+.body-lg {
+  font-size: 1.125rem;
+  letter-spacing: -0.01em;
+}
+
+.label-md {
+  font-size: 0.875rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+.body-sm {
+  font-size: 0.875rem;
+}
+
+/* Component utilities */
+.ghost-border {
+  border: 1px solid var(--color-outline-variant);
+}
+
+.flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.gradient-hero {
+  background: linear-gradient(120deg, var(--color-primary), var(--color-primary-container));
+  color: var(--color-on-primary);
+}
+
+.shadow-ambient {
+  box-shadow: 0px 20px 40px rgba(29, 27, 24, 0.04);
+}
